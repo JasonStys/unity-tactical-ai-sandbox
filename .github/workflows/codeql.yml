@@ -40,7 +40,7 @@ jobs:
           dotnet restore UnityTacticalAI.slnx --locked-mode --configfile NuGet.Config
           dotnet build UnityTacticalAI.slnx -c Release --no-restore
       - name: Analyze
-        uses: github/codeql-action/analyze@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
+        uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
 
   analyze-designer:
     name: Analyze actual Windows WinForms designer
@@ -60,6 +60,6 @@ jobs:
         run: |
           dotnet restore src/TacticalAI.Designer/TacticalAI.Designer.csproj --locked-mode --configfile scripts/NuGet.Native.Config
           dotnet build src/TacticalAI.Designer/TacticalAI.Designer.csproj -c Release --no-restore
-      - uses: github/codeql-action/analyze@33d7b85da1a04171e211befe2c739303b9a4c066
+      - uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934
         with:
           category: /language:csharp/os:windows/designer
